@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701714586255",
+    "project_id": "menu-qr-fcdb7",
+    "storage_bucket": "menu-qr-fcdb7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701714586255:android:320ad3621b6db24db7aefa",
+        "android_client_info": {
+          "package_name": "com.example.menu_qr_scan_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZElsAD7fQ6S0sgMnGAdnLakJXh46NA0Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
