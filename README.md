@@ -1,17 +1,52 @@
-# menu_qr_scan_app
+# 3D Menu — QR Restaurant Ordering Demo
 
-A new Flutter project.
+A Flutter restaurant-menu application combining scanned QR menu IDs, Firebase data and a 3D product viewer.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Restaurant and menu browsing with food details
+- QR scanner with menu-item lookup and error handling
+- 3D viewer for supported model assets
+- Favorites, cart and order-history workflows
+- Firebase authentication, Firestore and Storage configuration
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter · Dart · Firebase Auth · Cloud Firestore · Firebase Storage · mobile_scanner · model_viewer_plus · Provider
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `^3.11.5`).
+- A supported device/emulator and the required platform development tools.
+- Use an authorized Firebase project and follow the repository's [Setup Guide](SETUP_GUIDE.md) for authentication, Firestore collections, model assets and scanner/device requirements. Use a physical device when validating camera and 3D functionality.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/menu_qr_scan_app.git
+cd menu_qr_scan_app
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/features/`](lib/features/)
+- [`lib/models/`](lib/models/)
+- [`lib/services/`](lib/services/)
+- [`SETUP_GUIDE.md`](SETUP_GUIDE.md)
+
+## Project status
+
+A restaurant-menu and ordering workflow demonstration. Validate backend rules, order processing and device permissions before deployment.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
